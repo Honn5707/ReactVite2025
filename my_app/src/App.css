@@ -1,0 +1,83 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.card{
+  width: 150px;
+  height: 140px;
+  border-right:  1px solid rgba(128, 128, 128, 0.288);
+  border-left:  1px solid rgba(128, 128, 128, 0.288);
+  border-radius: 10px;
+  box-shadow: 0 0 4px rgba(110, 110, 110, 0.212);
+}
+
+.card p{
+  font-size: 18px;
+}
+
+.card .price{
+  font-size: 20px;
+  color: red;
+  font-weight: bold;
+  width: 100%;
+  padding: 15px 0;
+  border-top: 1px solid rgba(110, 110, 110, 0.212);
+}
+
+.nav-list { display: flex; list-style: none; background-color: rgb(10, 10, 34); width: 600px;height: 100px;}
+.nav-list li { margin: 0 10px; width: 200px; height: 100px; line-height: 100px;}
+.nav-list li a{color: white; text-decoration: none; font-size: 25px;}
+
+p span{
+  font-weight: bold;
+  font-size: 20px;
+  color: rgb(53, 52, 52);
+}
+p{color:rgb(0, 0, 0)}
+
+button{
+  width: 150px;
+  height: 80px;
+  margin-bottom: 10px;
+  color: white;
+  font-size: 20px;
+}
