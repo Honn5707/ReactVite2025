@@ -34,11 +34,16 @@ import  Exstate17 from './stateComponents/Ex17'
 import  Exstate18 from './stateComponents/Ex18'
 import Test from './stateComponents/test'
 import Blog from './stateComponents/blog'
+import MovieReview from './stateComponents/MovieReview'
+import ShoppingList from './stateComponents/ShoppingList'
+import CommentList from './stateComponents/CommentBoard'
+import StudentManager from './stateComponents/Student'
+import TodoApp from './stateComponents/TodoApp'
 function App() {
 
   return (
     <>
-      <Blog/>
+      <TodoApp />
     </>
   )
 }
